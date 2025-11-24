@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- tab info -->
+    <title>Yummy-Quiz</title>
+    <link rel="icon" href="./Images/logo.png">
+    <!-- fonts -->
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <!-- bs -->
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <!-- Native -->
+    <link rel="stylesheet" href="./CSS/index.css">
+    <link rel="stylesheet" href="./CSS/media.css">
+</head>
+
+
+
+<body>
+
+
+
+    <div id="loadingScreen">
+        <span class="loader"></span>
+    </div>
+
+
+
+
+
+    <!-- START OF NAVBAR -->
+
+    <nav class="navbar bg-body-tertiary fixed-top">
+
+        <div class="container-lg position-relative">
+
+
+            <div id="offcanvas" class="offcanvas offcanvas-start show position-absolute" tabindex="-1"
+                aria-labelledby="offcanvasNavbarLabel" data-bs-backdrop="false" data-bs-scroll="true"
+                data-bs-keyboard="false">
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 p-4">
+                        <li class="nav-item">
+                            <a id="navSearch" class="nav-link text-white pb-3 fs-6 " href="#searchSection">Search</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="navCategories" class="nav-link text-white pb-3 fs-6 "
+                                href="#categoriesSection">Categories</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="navAreas" class="nav-link text-white pb-3 fs-6 " href="#areasSection">Area</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="navIngredients" class="nav-link text-white pb-3 fs-6 "
+                                href="#ingrSection">Ingredients</a>
+                        </li>
+                        <li class="nav-item">
+                            <a id="navContact" class="nav-link text-white pb-3 fs-6 " href="#contactUsSection">Contact
+                                us</a>
+                        </li>
+                    </ul>
+
+
+                    <div class="footer-of-links">
+                        <div class="icons-collapse">
+                            <a href=""><i class="fa-brands fa-facebook" style="color: #ffffff;"></i></a>
+                            <a href=""> <i class="fa-brands fa-twitter" style="color: #ffffff;"></i></a>
+                            <a href=""><i class="fa-solid fa-globe" style="color: #ffffff;"></i></a>
+                        </div>
+                        <p class="text-white">Copyright Â© 2019 All Rights Reserved.</p>
+                    </div>
+                </div>
+
+                <div class="offcanvas-body d-flex flex-column justify-content-between align-items-center">
+
+                    <a class="w-75" href=""><img class="py-4" src="./Images/logo.png" alt=""></a>
+
+                    <button id="navToggler" class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <i id="barsIcon" class="d-block fa-solid fa-bars fs-1"></i>
+                        <i id="closeIcon" class="d-none fa-solid fa-xmark fs-1"></i>
+                    </button>
+
+                    <div class="icons-nav d-flex flex-column py-4">
+                        <a href=""><i class="fa-solid fa-globe"></i></a>
+                        <a href=""><i class="fa-solid fa-share-nodes"></i></a>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </nav>
+
+    <!-- END OF NAVBAR -->
+
+    <!-- START OF Main -->
+
+
+
+    <section id="homeSection">
+        <div class="container-lg mx-auto">
+            <div id="homeMealsRow" class="row g-4 mx-auto"></div>
+        </div>
+
+        <div class="container mx-auto">
+            <div id="homeMealDetails" class="row d-none"></div>
+        </div>
+    </section>
+
+
+
+    <!-- END OF Main -->
+
+    <!-- START OF SEARCH -->
+
+
+    <section id="searchSection" class="d-none">
+
+        <div id="inputsSearch">
+            <div class="container-lg mx-auto py-5 px-5">
+                <div class="row input">
+                    <div class="col-md-5 my-2">
+                        <input id="searchByNameInput" class="form-control py-1" placeholder="Search by name">
+                    </div>
+                    <div class="col-md-5 my-2">
+                        <input id="searchByFirstLetterInput" maxlength="1" class="form-control py-1"
+                            placeholder="Search by first letter">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-lg mx-auto">
+            <div id="searchMealsRow" class="row"></div>
+        </div>
+
+        <div class="container-lg mx-auto">
+            <div id="searchMealDetails" class="row d-none"></div>
+        </div>
+
+    </section>
+
+
+    <!-- End OF SEARCH -->
+
+    <!-- Start of cat -->
+
+    <section id="categoriesSection" class="d-none">
+        <div class="container mx-auto">
+            <div id="categoryRow" class="row"></div>
+        </div>
+
+        <div class="container mx-auto">
+            <div id="mealsInEachCatRow" class="row d-none"></div>
+        </div>
+
+        <div class="container mx-auto">
+            <div id="categoryMealDetails" class="row d-none"></div>
+        </div>
+    </section>
+
+
+    <!-- End of cat -->
+
+    <!-- Start of areas -->
+
+    <section id="areasSection" class="d-none">
+        <div class="container mx-auto">
+            <div id="areasRow" class="row"></div>
+        </div>
+
+        <div class="container mx-auto py-3">
+            <div id="mealsInEachAreaRow" class="row d-none"></div>
+        </div>
+
+        <div class="container mx-auto">
+            <div id="areaMealDetails" class="row d-none"></div>
+        </div>
+    </section>
+
+
+
+
+    <!-- End of areas -->
+
+    <!-- Start of ingr -->
+
+    <section id="ingrSection" class="d-none">
+        <div class="container mx-auto">
+            <div id="ingrRow" class="row"></div>
+        </div>
+
+        <div class="container mx-auto">
+            <div id="mealInEachIngrRow" class="row d-none"></div>
+        </div>
+
+        <div class="container mx-auto">
+            <div id="ingredientMealDetails" class="row d-none"></div>
+        </div>
+    </section>
+
+
+    <!-- End of ingr -->
+
+    <!-- Start of contact us -->
+
+
+    <section id="contactUsSection" class="d-none">
+        <div class="contact-us">
+            <div class="container mx-auto w-75">
+                <div class="vh-100 row d-flex flex-column justify-content-center align-items-center">
+                    <form id="myForm" action="">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="input-group mb-3">
+                                    <input oninput="checkName(this.value)" type="text" id="uName"
+                                        class="form-control py-2 px-4 bg-white" placeholder="Enter Your Name"
+                                        aria-label="Username" aria-describedby="basic-addon1">
+                                </div>
+                                <div class="d-none text-muted bg-danger rounded-2 mb-3" id="nameInstruction">Only
+                                    letters
+                                    and spaces. Start with a
+                                    capital letter.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="input-group mb-3">
+                                    <input oninput="checkEmail(this.value)" id="email" type="text"
+                                        class="form-control py-2 px-4 bg-white" placeholder="Enter Your Email"
+                                        aria-label="Username" aria-describedby="basic-addon1">
+
+                                </div>
+                                <div class="d-none text-muted bg-danger rounded-2 mb-3" id="emailInstruction">Enter a
+                                    valid
+                                    email
+                                    (example@gmail.com).
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="input-group mb-3">
+                                    <input oninput="checkPhone(this.value)" type="text" id="phoneNum"
+                                        class="form-control py-2 px-4 bg-white" placeholder="Enter Your Phone"
+                                        aria-label="Username" aria-describedby="basic-addon1">
+                                </div>
+                                <div class="d-none text-muted bg-danger rounded-2 mb-3" id="phoneInstruction">Only
+                                    numbers,
+                                    10-15 digits</div>
+
+                            </div>
+                            <div class="col-md-6">
+                                <div class="input-group mb-3">
+                                    <input oninput="checkAge(this.value)" type="text" id="age"
+                                        class="form-control py-2 px-4 bg-white" placeholder="Enter Your Age"
+                                        aria-label="Username" aria-describedby="basic-addon1">
+                                </div>
+                                <div class="d-none text-muted bg-danger rounded-2 mb-3" id="ageInstruction">Enter a
+                                    number
+                                    between 1 and 120.</div>
+
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="input-group mb-3">
+                                    <input oninput="checkPassword(this.value)" id="Password" type="password"
+                                        class="form-control py-2 px-4 bg-white" placeholder="Enter Your Password"
+                                        aria-label="Username" aria-describedby="basic-addon1">
+
+                                </div>
+                                <div class="d-none text-muted bg-danger rounded-2 mb-3" id="passInstruction">Min 8
+                                    chars,
+                                    include uppercase,
+                                    lowercase,
+                                    number & special char.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="input-group mb-3">
+                                    <input oninput="checkRePass()" type="password" id="rePass"
+                                        class="form-control py-2 px-4 bg-white" placeholder="Repassword"
+                                        aria-label="Username" aria-describedby="basic-addon1">
+                                </div>
+                                <div class="text-muted d-none bg-danger rounded-2 mb-3" id="rePassInstruction">Must
+                                    match
+                                    the password above.</div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="button d-flex justify-content-center">
+                            <button id="submitBtn" disabled type="submit" class="btn btn-outline-danger py-2 px-4">submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- End od contact us -->
+
+
+
+
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/index.js"></script>
+</body>
+
+</html>

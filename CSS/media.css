@@ -1,0 +1,70 @@
+@media (min-width: 575.98px) {}
+
+@media (min-width: 768px) {}
+
+@media (min-width: 992px) {
+
+    .offcanvas {
+        max-width: 6%;
+        position: fixed;
+        inset: 0;
+        height: 100vh;
+    }
+
+    .meal-img {
+        margin-left: 25px !important;
+    }
+
+    .meal-details {
+        margin-inline: 30px !important;
+        margin-top: 40px !important;
+        width: 100% !important;
+    }
+
+    .meal-card h1 {
+        font-size: 20px;
+        font-weight: 500;
+        margin-bottom: 7px !important;
+        margin-top: 10px !important;
+    }
+
+    .meal-card p {
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    h1 {
+        font-size: 16px;
+    }
+
+    h1{
+        font-size: 16px;
+    }
+    .content-ingr h1{
+        font-size: 18px;
+    }
+
+    .content-ingr p{
+        font-size: 14px;
+    }
+
+    #searchSection .input{
+        margin-left: 70px !important;
+    }
+
+
+    .area-card .fa-solid,
+    .content-ingr .fa-solid{
+        font-size: 50px !important;
+    }
+    .area-card h1{
+        font-size: 25px;
+    }
+    .content-ingr h1 , p{
+        font-size: 20px;
+    }
+}
+
+@media (min-width: 1200px) {}
+
+@media (min-width: 1400px) {}
